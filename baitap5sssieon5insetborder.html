@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>body{
+            height:100vh;
+            background-color: #222;
+            display:flex;
+            padding-top: 10vw;
+            box-sizing: border-box;
+            justify-content: center;
+            align-items: center;
+        }
+        .container{
+            margin:30vw;
+            background-color: azure;
+            width:50vw;
+            height:40vh;
+            padding:5vw;
+            position:static;
+            justify-content: center;
+            align-items: center;
+        }
+        .content{
+            border:30px solid dodgerblue;
+            background-color:dimgrey;
+            width:40vw;
+            height:15vh;
+            text-align: center;
+            transition: 1s border;
+            transition-timing-function: ease-in-out;
+            font-size: 50px;
+            font-weight: bold;
+            padding-top: 10vw;
+            margin:-25px;
+        }
+        .content:hover{
+            border:30px solid dimgrey;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="content">Inset Border</div>
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>.container{
+        box-sizing:border-box;
+            background-color:#3d314add;
+            border:100px solid rgb(240, 248, 255) ;
+            width:70vw;
+            height:60vw;
+            margin:10vw;
+            position:fixed;
+            color:white;
+        }
+         .content{
+            font-size:25px;
+            font-weight: bold;
+            text-align: center;
+            padding-top:10vw;
+            box-sizing: border-box;
+            transition: 1s ease-in;
+         }
+        .container:hover{
+            border:50px solid rgb(240, 248, 255) ;
+            transition-timing-function: ease-in-out;
+            transition-duration: 1s;
+        }
+            .content:hover{
+            transform:scale(1.7);
+        }
+        </style>
+</head>
+<body>
+    <div class="container"><div class="content">Shrink</div></div>
+</body>
+</html>
